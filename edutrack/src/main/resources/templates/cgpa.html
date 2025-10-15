@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Main</title>
+    <link rel="stylesheet" href="/main.css">
+
+</head>
+<body>
+    <div class="main">
+        <img src="/images/tkec.jpeg">
+    <form th:action="@{/cgpa}" method="post" th:onsubmit="return calculation()">
+        
+        <h2 th:text="${cgpa}"></h2>
+
+
+         <p th:text="${name}" id="name"></p>
+         <p th:text="${rollnumber}" id="roll"></p>
+         <p th:text="${department}" id="department"></p>
+         <p th:text="${dateofbirth}" id="dateofbirth"></p>
+         <p th:text="${address}" id="address"></p>
+
+        <input type="text" id="rollnumber" name="rollnumber" placeholder="Enter Your RollNumber" required>
+        <label for="cgpa"></label>
+        <input  type="hidden" id="cgpa" name="cgpa" required>
+
+        <div class="sub">
+        <input type="number" id="sub1" placeholder="full Stack Web Development">
+        <input type="number" id="sub2" placeholder="Software Testing and Analytics">
+        <input type="number" id="sub3" placeholder="Computer Network">
+        <input type="number" id="sub4" placeholder="Embedded and IOT">
+        <input type="number" id="sub5" placeholder="Distributed Computing">
+        <input type="number" id="sub6" placeholder="Big Data Analystics"><br>
+        </div>
+
+        <button type="button" >CGPA</button>
+        <button type="submit" onclick="calculation()">submit</button>
+        <p id="message" th:if="${message}" th:text="${message}" style="display: none;"></p>
+
+    </form>
+    </div>
+<script>
+       
+    //    form on submit return function
+        function calculation(){ 
+               
+    // parse the input values
+
+        let sub1 = parseFloat(document.getElementById("sub1").value);
+        let sub2 = parseFloat(document.getElementById("sub2").value);
+        let sub3 = parseFloat(document.getElementById("sub3").value);
+        let sub4 = parseFloat(document.getElementById("sub4").value);
+        let sub5 = parseFloat(document.getElementById("sub5").value);
+        let sub6 = parseFloat(document.getElementById("sub6").value);
+
+    //must Enter input value other wise Nan
+        if(isNaN(sub1) ||isNaN(sub2) ||isNaN(sub3) ||isNaN(sub4) ||isNaN(sub5) ||isNaN(sub6) ){
+            alert("Please Enter All Subject...!");
+            return false;
+
+        }else if(sub1 && sub2 && sub3 && sub4 && sub5 && sub6){
+                // Average and CGPA calulation
+        sum = (sub1+sub2+sub3+sub4+sub5+sub6)/6;
+        total=sum/6;
+        cgpa=total.toFixed(2)
+
+    // Insert CGPA to the HTML content and Value pass the value       
+        result=document.getElementById("cgpa");
+        result.textContent=cgpa;
+        document.getElementById("cgpa").value = cgpa;
+        return true;
+}  
+        }
+        window.onload=function(){
+        message=document.getElementById("message");
+        if(message.textContent){
+            alert(message.textContent)
+        }
+        }
+
+  document.addEventListener("DOMContentLoaded", () => {
+  const btn = document.querySelector("button[type='button']");
+  const sub = document.querySelector(".sub");
+
+  btn.addEventListener("click", (e) => {
+    e.preventDefault(); // prevent form submit at first
+    sub.classList.add("show"); // show subjects
+  });
+});
+
+   
+</script>
+</body>
+</html>

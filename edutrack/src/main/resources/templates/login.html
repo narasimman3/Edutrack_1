@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/login.css">
+</head>
+<body>
+    <div class="loginform">
+    <form method="post" th:action="@{/login}">
+
+        
+        <input type="text" name="name" placeholder="Enter Your Name" th:value="${name}" required><br>
+
+        
+        <input type="text" name="rollnumber" placeholder="Enter Your RollNumber" th:value="${rollnumber}"  required><br>
+
+        <button type="submit" onclick="login()">Submit</button>
+        
+        <p id="mes3" th:if="${loginmessage1}" th:text="${loginmessage1}" style="display: none;"></p>
+        <p id="mes4" th:if="${loginmessage2}" th:text="${loginmessage2}" style="display: none;"></p>
+      
+    </form>
+    </div>
+  
+<script>
+    window.onload=function(){
+        let message1=document.getElementById("mes3");
+        let message2=document.getElementById("mes4");
+
+        if(message1){
+        alert(message1.textContent);
+        window.location.href="/cgpa";
+        }else{
+            alert(message2.textContent);
+        } 
+    }       
+</script>
+    
+</body>
+</html>

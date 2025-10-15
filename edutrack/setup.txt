@@ -1,0 +1,68 @@
+Dependancies
+1.Spring Web
+2.Spring web services
+3.jpa
+4.mysql
+5.thymeleaf
+6.lombok
+
+
+📦src
+ ┣ 📂main
+ ┃ ┣ 📂java
+ ┃ ┃ ┗ 📂com
+ ┃ ┃ ┃ ┗ 📂edutrack
+ ┃ ┃ ┃ ┃ ┣ 📂Controller
+ ┃ ┃ ┃ ┃ ┃ ┣ 📜EduController.java
+ ┃ ┃ ┃ ┃ ┃ ┗ 📜LoginController.java
+ ┃ ┃ ┃ ┃ ┣ 📂Model
+ ┃ ┃ ┃ ┃ ┃ ┗ 📜Students.java
+ ┃ ┃ ┃ ┃ ┣ 📂Repository
+ ┃ ┃ ┃ ┃ ┃ ┗ 📜Edurepository.java
+ ┃ ┃ ┃ ┃ ┗ 📜EdutrackApplication.java
+ ┃ ┗ 📂resources
+ ┃ ┃ ┣ 📂static
+ ┃ ┃ ┃ ┣ 📂images
+ ┃ ┃ ┃ ┃ ┣ 📜1.jpeg
+ ┃ ┃ ┃ ┃ ┣ 📜10.jpg
+ ┃ ┃ ┃ ┃ ┣ 📜11.jpg
+ ┃ ┃ ┃ ┃ ┣ 📜12.jpg
+ ┃ ┃ ┃ ┃ ┣ 📜2.jpeg
+ ┃ ┃ ┃ ┃ ┣ 📜3.jpeg
+ ┃ ┃ ┃ ┃ ┣ 📜4.jpg
+ ┃ ┃ ┃ ┃ ┣ 📜5.png
+ ┃ ┃ ┃ ┃ ┣ 📜6.jpg
+ ┃ ┃ ┃ ┃ ┣ 📜7.jpg
+ ┃ ┃ ┃ ┃ ┣ 📜8.jpg
+ ┃ ┃ ┃ ┃ ┣ 📜9.jpg
+ ┃ ┃ ┃ ┃ ┣ 📜assassins-creed-12000x6871-16786.jpeg
+ ┃ ┃ ┃ ┃ ┣ 📜assassins-creed-5120x2880-21640.jpg
+ ┃ ┃ ┃ ┃ ┣ 📜back.jpg
+ ┃ ┃ ┃ ┃ ┣ 📜back2.jpg
+ ┃ ┃ ┃ ┃ ┣ 📜butterfly.jpg
+ ┃ ┃ ┃ ┃ ┣ 📜eiffel-tower-dreamy-5120x2880-18776.jpeg
+ ┃ ┃ ┃ ┃ ┣ 📜forest.jpg
+ ┃ ┃ ┃ ┃ ┣ 📜jungle-tree-dark-3840x2160-22695.jpg
+ ┃ ┃ ┃ ┃ ┣ 📜lidia-sobieska-tekken-8-3840x2160-17736.jpeg
+ ┃ ┃ ┃ ┃ ┣ 📜night-fury-light-fury-how-to-train-your-dragon-3940x2160-190.jpg
+ ┃ ┃ ┃ ┃ ┣ 📜playerunknowns-5120x2880-20844.jpg
+ ┃ ┃ ┃ ┃ ┣ 📜scenic-moon-5120x2880-11273.jpg
+ ┃ ┃ ┃ ┃ ┣ 📜surreal-duality-5120x2880-22073.jpg
+ ┃ ┃ ┃ ┃ ┗ 📜tkec.jpeg
+ ┃ ┃ ┃ ┣ 📜back.jpg
+ ┃ ┃ ┃ ┣ 📜back2.jpg
+ ┃ ┃ ┃ ┣ 📜gif.gif
+ ┃ ┃ ┃ ┣ 📜login.css
+ ┃ ┃ ┃ ┣ 📜main.css
+ ┃ ┃ ┃ ┗ 📜style.css
+ ┃ ┃ ┣ 📂templates
+ ┃ ┃ ┃ ┣ 📜cgpa.html
+ ┃ ┃ ┃ ┣ 📜login.html
+ ┃ ┃ ┃ ┗ 📜register.html
+ ┃ ┃ ┗ 📜application.properties
+ ┗ 📂test
+ ┃ ┗ 📂java
+ ┃ ┃ ┗ 📂com
+ ┃ ┃ ┃ ┗ 📂edutrack
+ ┃ ┃ ┃ ┃ ┗ 📂edutrack
+ ┃ ┃ ┃ ┃ ┃ ┗ 📜EdutrackApplicationTests.java

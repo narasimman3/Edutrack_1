@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/style.css">
+    
+
+</head>
+<body>
+    <div class="registerform">
+        <h1>THE KAVERY ENGINEERING COLLEGE</h1>
+    <form method="post" th:action="@{/main}" th:object="${students}">
+            <input id="name" type="text" placeholder="Enter Your Name          " th:field="*{name}" required> <br>
+
+        
+            <input id="roll" type="text" placeholder="Enter Your RollNumber" th:field="*{rollnumber}" required><br> 
+        
+           <input type="radio" th:field="*{batch}" value="2022-2026" required>2022-2026
+           <input type="radio" th:field="*{batch}" value="2023-2027" required>2023-2027 <br>
+
+
+        <select th:field="*{department}" required>
+            <option value="">Select Department</option>
+            <option value="IT" >IT</option>
+            <option value="CSE" >CSE</option>
+            <option value="AI & DS" >AI & DS</option>
+            <option value="EEE" >EEE</option>
+            <option value="ECE" >ECE</option>
+        </select><br>
+
+        
+
+        
+        <input id="dateofbirth" type="date" placeholder="Enter Your Date Of Birth" th:field="*{dateofbirth}" required> <br>
+
+        
+        <input id="address" type="text" placeholder="Enter Your Address" th:field="*{address}" required> <br>
+        
+        <button type="submit">Register</button>
+    <a href="/login"> <button type="button">Login</button> </a>
+    </form>
+    </div>
+    <p th:if="${message1}" id="mes1" th:text="${message1}" style="display: none;"></p>
+    <p th:if="${message2}" id="mes2" th:text="${message2}" style="display: none;"></p>
+    
+    <script>
+
+        // Get the message from java
+        window.onload=function(){
+            let message1=document.getElementById("mes1");
+            let message2=document.getElementById("mes2");
+
+            if(message1){
+            alert(message1.textContent);
+            window.location.href="/login";
+            } 
+            else{
+                alert(message2.textContent);
+                window.location.href="/login";
+            }
+
+        }
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,97 @@
+*{
+    padding: 0;
+    margin: 0;
+    
+}
+
+body{
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    animation: anime 10s linear infinite;
+    background-image: url("/images/scenic-moon-5120x2880-11273.jpg");
+
+
+}
+
+
+form{
+    filter: drop-shadow(1px 1px 5px white);
+width: 500px;
+box-shadow: 1px 1px 3px 2px white;
+background: rgba(255, 255, 255, 0.114);
+backdrop-filter: blur(5px);
+height: 400px;
+border-radius: 20px;
+padding-top:20px;
+margin-top: 20px;
+position: relative;
+}
+img{
+    width: 50px;
+    height: 50px;
+    filter: drop-shadow(0 0 5px white);
+    border-radius: 5px;
+    margin-top: 20px;
+}
+.sub {
+  width: 0;
+  height: 0;
+  opacity: 0;
+  transition: all 0.5s ease;
+}
+
+/* When visible */
+.sub.show {
+  width: 200px;
+  height: 330px;
+  opacity: 1;
+}
+p{
+    font-size: 18px;
+    color: rgb(0, 0, 0);
+    text-shadow: 1px 1px 5px rgb(255, 255, 255);
+    margin: 20px;
+    font-weight: bold;
+}
+
+input{
+    border: none;
+    border-radius: 20px;
+    padding: 10px;
+    background-color: rgba(0, 0, 0, 0.21);
+    font-weight: bold;
+}
+input::placeholder{
+    color: black;
+}
+.sub input {
+  width: 100%;
+  margin: 8px ;
+  transform: translateX(57%);
+  padding: 10px;
+  border: 2px solid #fff2f2;
+  border-radius: 8px;
+  background: transparent;
+  color: #1b1a1a;
+}
+button{
+    margin-top: 30px;
+    border: none;
+    border-radius: 20px;
+    width: 100px;
+    height: 30px;
+    cursor: pointer;
+    background-color: rgba(0, 0, 0, 0.21);
+    box-shadow: 0px 0px 5px rgb(20, 236, 251);
+    color: rgb(1, 1, 87);
+    font-weight: 1000;
+}
+button:active {
+    transform: scale(0.9);
+}
